@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="460" viewBox="0 0 1600 460">
+<title>3D Skills Arsenal four-beat storyboard</title>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#061018"/><stop offset="1" stop-color="#171028"/></linearGradient><linearGradient id="l"><stop stop-color="#8fe5e0"/><stop offset=".5" stop-color="#ffb45e"/><stop offset="1" stop-color="#ff75c3"/></linearGradient></defs>
+<rect width="1600" height="460" rx="28" fill="url(#b)"/>
+<text x="60" y="70" font-family="Verdana" font-size="24" letter-spacing="5" fill="#8fe5e0">ONE CONNECTED WORKFLOW</text>
+<g font-family="Verdana" fill="#f6f0e6">
+<g transform="translate(70 130)"><rect width="320" height="250" rx="22" fill="#112536" stroke="#8fe5e0"/><circle cx="160" cy="100" r="58" fill="none" stroke="#ffb45e" stroke-width="8"/><path d="M100 190 Q160 130 220 190" fill="none" stroke="#8fe5e0" stroke-width="8"/><text x="24" y="232" font-size="26">01 / CAMERA</text></g>
+<g transform="translate(450 130)"><rect width="320" height="250" rx="22" fill="#17253b" stroke="#ffb45e"/><path d="M42 170 Q100 55 160 150 T278 110" fill="none" stroke="#8fe5e0" stroke-width="8"/><circle cx="160" cy="125" r="18" fill="#ffb45e"/><text x="24" y="232" font-size="26">02 / WORLD</text></g>
+<g transform="translate(830 130)"><rect width="320" height="250" rx="22" fill="#2b1c30" stroke="#ff75c3"/><path d="M65 165 L160 70 L255 165 L160 215 Z" fill="none" stroke="#ffb45e" stroke-width="8"/><path d="M160 70V215" stroke="#8fe5e0" stroke-width="6"/><text x="24" y="232" font-size="26">03 / CHANGE</text></g>
+<g transform="translate(1210 130)"><rect width="320" height="250" rx="22" fill="#1d2632" stroke="#8fe5e0"/><path d="M78 170 Q120 74 160 170 T242 170" fill="none" stroke="#ffb45e" stroke-width="8"/><circle cx="160" cy="120" r="26" fill="#ff75c3"/><text x="24" y="232" font-size="26">04 / CHARACTER</text></g>
+</g>
+<path d="M390 255H450M770 255H830M1150 255H1210" stroke="url(#l)" stroke-width="8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600">
+<title>3D Skills Arsenal layer map</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080c13"/><stop offset="1" stop-color="#131d2b"/></linearGradient><linearGradient id="g"><stop stop-color="#8fe5e0"/><stop offset="1" stop-color="#ffb45e"/></linearGradient></defs>
+<rect width="1600" height="600" rx="28" fill="url(#bg)"/>
+<text x="70" y="80" font-family="Verdana" font-size="26" letter-spacing="6" fill="#8fe5e0">THE ARSENAL / LAYERS</text>
+<g font-family="Verdana" fill="#f6f0e6">
+<g transform="translate(80 150)"><rect width="300" height="280" rx="20" fill="#132b38" stroke="#8fe5e0" stroke-width="2"/><text x="28" y="62" font-size="28" font-weight="700">CONTROL</text><text x="28" y="116" font-size="20" fill="#c9d6df">Blender MCP</text><text x="28" y="150" font-size="20" fill="#c9d6df">Open 3D Skills</text><text x="28" y="206" font-size="18" fill="#8fe5e0">agent → scene</text></g>
+<g transform="translate(450 150)"><rect width="300" height="280" rx="20" fill="#1e2939" stroke="#ffb45e" stroke-width="2"/><text x="28" y="62" font-size="28" font-weight="700">SPINE</text><text x="28" y="116" font-size="20" fill="#c9d6df">Blender Skills</text><text x="28" y="150" font-size="20" fill="#c9d6df">camera · light · render</text><text x="28" y="206" font-size="18" fill="#ffb45e">scene → shot</text></g>
+<g transform="translate(820 150)"><rect width="300" height="280" rx="20" fill="#2a2034" stroke="#ff75c3" stroke-width="2"/><text x="28" y="62" font-size="28" font-weight="700">WORLD</text><text x="28" y="116" font-size="20" fill="#c9d6df">Infinigen · Hunyuan</text><text x="28" y="150" font-size="20" fill="#c9d6df">TripoSG · TRELLIS</text><text x="28" y="206" font-size="18" fill="#ff75c3">asset → place</text></g>
+<g transform="translate(1190 150)"><rect width="300" height="280" rx="20" fill="#25282d" stroke="#8fe5e0" stroke-width="2"/><text x="28" y="62" font-size="28" font-weight="700">EXPERIENCE</text><text x="28" y="116" font-size="20" fill="#c9d6df">Three.js · Filament</text><text x="28" y="150" font-size="20" fill="#c9d6df">Kimodo · Mesh2Motion</text><text x="28" y="206" font-size="18" fill="#8fe5e0">shot → world</text></g>
+</g>
+<path d="M380 290H450M750 290H820M1120 290H1190" stroke="url(#g)" stroke-width="10" stroke-linecap="round"/>
+</svg>
