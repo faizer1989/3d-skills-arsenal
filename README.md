@@ -22,9 +22,11 @@ This is a visual, practical index of projects that help an agent build a scene t
 
 ## See the idea move
 
-<img src="assets/arsenal-loop.gif" alt="Animated 3D Skills Arsenal hero loop" width="100%" />
+The hero above is the single visual anchor. The motion version is packaged separately so the README keeps one clear first impression without repeating the same frame.
 
-The loop is an original repository asset. For the still art use [`hero-art.png`](assets/hero-art.png). For an editable type and layout fallback use [`hero.svg`](assets/hero.svg). For a downloadable motion preview use [`arsenal-loop.mp4`](assets/arsenal-loop.mp4).
+**Motion preview**  [`arsenal-loop.mp4`](assets/arsenal-loop.mp4) · [`arsenal-loop.gif`](assets/arsenal-loop.gif)
+
+For the still art use [`hero-art.png`](assets/hero-art.png). For an editable type and layout fallback use [`hero.svg`](assets/hero.svg).
 
 ## One connected workflow
 
