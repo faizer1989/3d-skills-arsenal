@@ -1,8 +1,16 @@
 {
   "name": "3D Skills Arsenal",
-  "version": "0.1.0",
-  "purpose": "A curated stack map for agent-directed 3D work",
+  "version": "0.3.0",
+  "purpose": "A production-minded visual map for agent-directed 3D shots",
+  "public_repo": "https://github.com/faizer1989/3d-skills-arsenal",
   "core": "https://github.com/EL4CTEO/blender-skills",
+  "art_direction": {
+    "mode": "README redesign",
+    "palette": {"background":"#061018","foreground":"#f6f0e6","primary":"#8fe5e0","accent":"#ffb45e","secondary":"#ff75c3"},
+    "motif": "a wireframe lens that becomes a world",
+    "assets": ["assets/hero-art.png","assets/hero.svg","assets/arsenal-loop.gif","assets/arsenal-loop.mp4","assets/storyboard.svg","assets/pipeline.svg"],
+    "design_spec": "DESIGN.md"
+  },
   "layers": [
     {"id":"agent_control","name":"Agent control","repos":["https://github.com/ahujasid/mcp-for-blender"]},
     {"id":"blender_spine","name":"Blender production spine","repos":["https://github.com/EL4CTEO/blender-skills"]},
@@ -14,5 +22,5 @@
     {"id":"character_motion","name":"Character motion","repos":["https://github.com/nv-tlabs/kimodo","https://github.com/Mesh2Motion/mesh2motion"]},
     {"id":"animated_web","name":"Animated 3D websites","repos":["https://github.com/Moh4696/open-3d-skills"]}
   ],
-  "rights": "Every linked project retains its own license and usage terms."
+  "rights": "Every linked project retains its own license and usage terms. Original visual assets in this repository are MIT licensed."
 }
