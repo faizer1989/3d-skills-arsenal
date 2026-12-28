@@ -2,7 +2,8 @@
 
 These are original art-direction assets for the repository presentation. They are safe to redistribute with the documentation under the repository license.
 
-- `hero.svg` and `hero.png` are the cover system.
+- `hero-art.png` is the cinematic cover artwork.
+- `hero.svg` and `hero.png` are the editable type and layout fallback.
 - `arsenal-loop.gif` is the animated hero loop used in the README.
 - `storyboard.svg` is the four-beat narrative map.
 - `pipeline.svg` is the layer map for the public stack.

@@ -1,6 +1,6 @@
 {
   "name": "3D Skills Arsenal",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "purpose": "A production-minded visual map for agent-directed 3D shots",
   "public_repo": "https://github.com/faizer1989/3d-skills-arsenal",
   "core": "https://github.com/EL4CTEO/blender-skills",
@@ -8,7 +8,7 @@
     "mode": "README redesign",
     "palette": {"background":"#061018","foreground":"#f6f0e6","primary":"#8fe5e0","accent":"#ffb45e","secondary":"#ff75c3"},
     "motif": "a wireframe lens that becomes a world",
-    "assets": ["assets/hero.svg","assets/arsenal-loop.gif","assets/arsenal-loop.mp4","assets/storyboard.svg","assets/pipeline.svg"]
+    "assets": ["assets/hero-art.png","assets/hero.svg","assets/arsenal-loop.gif","assets/arsenal-loop.mp4","assets/storyboard.svg","assets/pipeline.svg"]
   },
   "layers": [
     {"id":"agent_control","name":"Agent control","repos":["https://github.com/ahujasid/mcp-for-blender"]},

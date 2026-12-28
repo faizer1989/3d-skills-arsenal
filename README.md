@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/faizer1989/3d-skills-arsenal">
-    <img src="assets/hero.svg" alt="3D Skills Arsenal — Blender Skills at the center of an agent-directed 3D stack" width="100%" />
+    <img src="assets/hero-art.png" alt="3D Skills Arsenal — a luminous aperture opening into an agent-directed 3D world" width="100%" />
   </a>
 </div>
 
@@ -22,7 +22,7 @@ This is a visual, practical index of projects that help an agent build a scene t
 
 <img src="assets/arsenal-loop.gif" alt="Animated 3D Skills Arsenal hero loop" width="100%" />
 
-The loop is an original repository asset. For a still, editable version use [`hero.svg`](assets/hero.svg). For a downloadable motion preview use [`arsenal-loop.mp4`](assets/arsenal-loop.mp4).
+The loop is an original repository asset. For the still art use [`hero-art.png`](assets/hero-art.png). For an editable type and layout fallback use [`hero.svg`](assets/hero.svg). For a downloadable motion preview use [`arsenal-loop.mp4`](assets/arsenal-loop.mp4).
 
 ## One connected workflow
 
@@ -83,7 +83,8 @@ Do not install the whole list by default. Pick the smallest stack that can carry
 ## What this repository contains
 
 - [`manifest.json`](manifest.json) — machine-readable layer map and source links.
-- [`assets/hero.svg`](assets/hero.svg) — editable cover artwork.
+- [`assets/hero-art.png`](assets/hero-art.png) — cinematic hero artwork.
+- [`assets/hero.svg`](assets/hero.svg) — editable type and layout fallback.
 - [`assets/arsenal-loop.gif`](assets/arsenal-loop.gif) — GitHub-safe animated hero loop.
 - [`assets/storyboard.svg`](assets/storyboard.svg) — four-beat creative treatment.
 - [`assets/pipeline.svg`](assets/pipeline.svg) — visual stack map.
