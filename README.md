@@ -16,6 +16,8 @@
 
 > **Blender Skills is the spine.** The **3D Skills Arsenal** supplies worlds, assets, motion and real-time rendering around it.
 
+The visual system is documented in [`DESIGN.md`](DESIGN.md), so the hero, diagrams and motion keep one authored direction as the arsenal grows.
+
 This is a visual, practical index of projects that help an agent build a scene that behaves like a scene. Start with the Blender production spine, then add the layer that your shot actually needs.
 
 ## See the idea move
@@ -83,6 +85,7 @@ Do not install the whole list by default. Pick the smallest stack that can carry
 ## What this repository contains
 
 - [`manifest.json`](manifest.json) — machine-readable layer map and source links.
+- [`DESIGN.md`](DESIGN.md) — visual direction, tokens and asset roles.
 - [`assets/hero-art.png`](assets/hero-art.png) — cinematic hero artwork.
 - [`assets/hero.svg`](assets/hero.svg) — editable type and layout fallback.
 - [`assets/arsenal-loop.gif`](assets/arsenal-loop.gif) — GitHub-safe animated hero loop.

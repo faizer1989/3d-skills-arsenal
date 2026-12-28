@@ -8,7 +8,8 @@
     "mode": "README redesign",
     "palette": {"background":"#061018","foreground":"#f6f0e6","primary":"#8fe5e0","accent":"#ffb45e","secondary":"#ff75c3"},
     "motif": "a wireframe lens that becomes a world",
-    "assets": ["assets/hero-art.png","assets/hero.svg","assets/arsenal-loop.gif","assets/arsenal-loop.mp4","assets/storyboard.svg","assets/pipeline.svg"]
+    "assets": ["assets/hero-art.png","assets/hero.svg","assets/arsenal-loop.gif","assets/arsenal-loop.mp4","assets/storyboard.svg","assets/pipeline.svg"],
+    "design_spec": "DESIGN.md"
   },
   "layers": [
     {"id":"agent_control","name":"Agent control","repos":["https://github.com/ahujasid/mcp-for-blender"]},
