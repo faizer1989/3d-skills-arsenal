@@ -1,41 +1,29 @@
-# 3D Skills Arsenal — visual direction
+[3D Skills Arsenal](README.md) / Art direction
 
-## Creative thesis
+# The line that moves
 
-One luminous aperture opens into many authored 3D worlds. Blender is the production spine. The surrounding tools supply the world, subject, motion and final experience.
+<img src="assets/hero-art.png" alt="A brass hummingbird with a glint of light on its beak." width="100%">
 
-## Visual language
+A bright line leads the eye through each picture. The bird’s beak divides the title. A fine crack in the moon becomes an opening. The white edge of a crossing rises into the crest of a wave.
 
-| Token | Value | Use |
-| --- | --- | --- |
-| Midnight | `#05070B` | page background and negative space |
-| Slate | `#111A27` | depth planes and system surfaces |
-| Ice | `#7CF4EE` | control, camera and connective light |
-| Amber | `#FFCF86` | world, material and payoff accents |
-| Magenta | `#FF9DD6` | transformation and motion accents |
-| Fog | `#8495A5` | secondary explanation and metadata |
+## The cover
 
-Use high contrast for the focal subject. Let the background stay quiet enough for the title and the proof to breathe.
+Place the [lettering](assets/hero.svg) over the [original plate](assets/hero-art.png) at the same width. Anton holds the two lines of type together. Leave the tip of the bill visible in the gap. At phone size the reader should still see a sharp eye, a red throat and two complete lines.
 
-## Asset roles
+## The light
 
-- `hero-art.png` is the finished cinematic cover. It carries atmosphere, depth and the first visual promise.
-- `hero.svg` is the editable type and layout fallback. Use it when exact text or a lightweight static export matters.
-- `arsenal-loop.gif` is a short GitHub-safe reveal from the approved hero. Keep the subject centered and the motion slow enough to read.
-- `storyboard.svg` explains the four narrative jobs with visual motifs and one connecting path.
-- `pipeline.svg` explains how the production spine and optional layers connect to an experience.
+| Colour | Where to look |
+| --- | --- |
+| Ink `#071216` | Shadow behind the feathers and beneath the studies |
+| Ivory `#FFF5DF` | Paper, foam and the first line of the title |
+| Marigold `#FFB45D` | The word Arsenal, the brass and the moon’s seams |
+| Petrol `#0B878D` | The bird’s crown, the fjord and the shaded folds of the wave |
+| Vermilion `#FB5939` | The bird’s throat and the paper crane |
 
-## Type and layout
+## The rhythm
 
-- Use uppercase labels for system metadata and sentence case for the viewer-facing promise.
-- Keep the strongest focal subject on the visual axis and reserve clear negative space for exact copy.
-- Let Markdown carry exact names, links and instructions. Use raster art for atmosphere and SVG for editable relationships.
-- Keep diagrams at a single reading width with generous outer padding. Every connector must communicate a real relationship.
+The cover holds still. The next image moves. Let the viewer discover the sun before asking them to change it. Use the [full-colour film](assets/arsenal-loop.mp4) for playback and the [frame study](scene/README.md) to teach timing.
 
-## Motion
+The hummingbird reads left to right like a page from a natural history book. Instrument Serif marks the stages and Manrope names them. Keep instructions, commands and links in GitHub’s native type so they reflow with the reader’s screen.
 
-Motion should feel like a camera finding a world. Prefer a gentle push-in, a small parallax drift and a clean loop. Avoid ornamental bouncing, rapid card cycling and motion that hides the focal subject.
-
-## Review bar
-
-At desktop width, the hero should read before the first paragraph. At narrow width, the focal subject and repository name must stay legible without a crop that removes the aperture, character or landscape. Any new asset should preserve the thesis, palette and subject hierarchy before it enters the README.
+[Browse the artwork and prompts](assets/README.md)

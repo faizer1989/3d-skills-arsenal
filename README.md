@@ -1,106 +1,55 @@
-<div align="center">
-  <a href="https://github.com/faizer1989/3d-skills-arsenal">
-    <img src="assets/hero-art.png" alt="3D Skills Arsenal — a luminous aperture opening into an agent-directed 3D world" width="100%" />
-  </a>
-</div>
+<img src="assets/cover.webp" alt="3D Skills Arsenal. The beak of a clockwork hummingbird slips between the two lines of the title." width="100%">
 
 <p align="center">
-  <strong>A production-minded map for making an AI agent carry a 3D shot from idea to world.</strong>
+  <strong>Direct a 3D shot with Codex.</strong><br>
+  <a href="https://github.com/faizer1989/3d-skills-arsenal/raw/refs/heads/main/scene/moon-bloom.blend">Get the .blend</a> · <a href="#start-with-blender-skills">Setup</a> · <a href="TOOLS.md">22 tools</a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/faizer1989/3d-skills-arsenal/stargazers"><img src="https://img.shields.io/github/stars/faizer1989/3d-skills-arsenal?style=flat-square&color=ffb45e" alt="GitHub stars" /></a>
-  <a href="https://github.com/faizer1989/3d-skills-arsenal/blob/main/LICENSE"><img src="https://img.shields.io/github/license/faizer1989/3d-skills-arsenal?style=flat-square&color=8fe5e0" alt="MIT license" /></a>
-  <img src="https://img.shields.io/badge/status-curated%20map-ff75c3?style=flat-square" alt="Curated map" />
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/bloom.webp">
+  <img src="assets/arsenal-loop.gif" alt="Moon Bloom. A basalt moon opens along gold seams above a fjord, reveals a small sun and folds shut again." width="100%">
+</picture>
 
-> **Blender Skills is the spine.** The **3D Skills Arsenal** supplies worlds, assets, motion and real-time rendering around it.
+**Moon Bloom** · 34 pieces of basalt, four seconds, one hidden sun. [Watch the MP4](https://github.com/faizer1989/3d-skills-arsenal/raw/refs/heads/main/assets/arsenal-loop.mp4) or [take the scene apart](scene/README.md).
 
-The visual system is documented in [`DESIGN.md`](DESIGN.md), so the hero, diagrams and motion keep one authored direction as the arsenal grows.
+## Start with Blender Skills
 
-This is a visual, practical index of projects that help an agent build a scene that behaves like a scene. Start with the Blender production spine, then add the layer that your shot actually needs.
+Save [`moon-bloom.blend`](https://github.com/faizer1989/3d-skills-arsenal/raw/refs/heads/main/scene/moon-bloom.blend) in a new folder. Open it in Blender 5.2 or 5.3 and press **F12** to render frame 33.
 
-## See the idea move
+<details>
+<summary><strong>Install Blender Skills in Codex</strong></summary>
 
-The hero above is the single visual anchor. The motion version is packaged separately so the README keeps one clear first impression without repeating the same frame.
-
-**Motion preview**  [`arsenal-loop.mp4`](assets/arsenal-loop.mp4) · [`arsenal-loop.gif`](assets/arsenal-loop.gif)
-
-For the still art use [`hero-art.png`](assets/hero-art.png). For an editable type and layout fallback use [`hero.svg`](assets/hero.svg).
-
-## One connected workflow
-
-The Arsenal is organized around four jobs that make a 3D result feel authored.
-
-<img src="assets/storyboard.svg" alt="Four-beat storyboard showing camera, world, transformation and character" width="100%" />
-
-1. **Camera** gives the subject somewhere to go.
-2. **World** keeps geography coherent while the camera travels.
-3. **Change** makes a transformation visible instead of implied.
-4. **Character** lets material, motion and performance become memorable.
-
-## Start here
-
-### 1. Install the production spine
-
-[Blender Skills](https://github.com/EL4CTEO/blender-skills) is the core workflow for scene setup, modeling, materials, animation, camera, lighting, rendering, compositing, simulation, export and QA.
+With Blender, Python 3.9+ and the Codex CLI installed, run these two commands in your terminal to add [Blender Skills](https://github.com/EL4CTEO/blender-skills).
 
 ```bash
 codex plugin marketplace add EL4CTEO/blender-skills
 codex plugin add blender-agent-skills@blender-agent-skills
 ```
 
-### 2. Give the agent live Blender control when the shot needs it
+</details>
 
-[Blender MCP](https://github.com/ahujasid/mcp-for-blender) connects an agent to a local Blender session for scene edits and visual checks.
+Start a fresh Codex session in that folder and try this direction.
 
-### 3. Add a layer by the shot you want
+> Use Blender Skills on a copy of `moon-bloom.blend`. Turn the sun and its glow **ice blue**. Keep the **gold seams**, camera and timing intact. Save as `ice.blend` and render frame 33 to `ice.png`.
 
-Do not install the whole list by default. Pick the smallest stack that can carry the hero, the action and the final payoff.
+[Compare both renders →](scene/README.md#change-the-light)
 
-## The layer map
+## Brass grows feathers
 
-<img src="assets/pipeline.svg" alt="Layer map from agent control through Blender spine, world generation and real-time experience" width="100%" />
+<img src="assets/pipeline.webp" alt="Three studies of a hummingbird. A pencil silhouette becomes an articulated brass mechanism, then a living bird in flight." width="100%">
 
-| Layer | What it contributes | Starting points |
-| --- | --- | --- |
-| **Agent control** | Reads and drives a local Blender session | [Blender MCP](https://github.com/ahujasid/mcp-for-blender) |
-| **Blender production spine** | Editable scenes, modeling, materials, geometry nodes, animation, camera, light, render, compositing, simulation, export and QA | [Blender Skills](https://github.com/EL4CTEO/blender-skills) |
-| **Procedural worlds** | Large natural and synthetic environments | [Infinigen](https://github.com/princeton-vl/infinigen), [Blosm](https://github.com/vvoovv/blosm), [Three Geospatial](https://github.com/takram-design-eng/three-geospatial) |
-| **World reconstruction** | Explorable 3D worlds from text or pixels | [HunyuanWorld](https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0) |
-| **Asset reconstruction** | Usable 3D assets from images or scans | [TripoSG](https://github.com/VAST-AI-Research/TripoSG), [TRELLIS.2](https://github.com/microsoft/TRELLIS), [VGGT](https://github.com/facebookresearch/vggt), [Depth Anything 3](https://github.com/ByteDance-Seed/Depth-Anything-3) |
-| **Materials and look development** | Surfaces, textures, HDRIs and repair tools | [Dream Textures](https://github.com/carson-katri/dream-textures), [Poly Haven](https://polyhaven.com/), [MeshLab](https://github.com/cnr-isti-vclab/meshlab) |
-| **Real-time and interactive 3D** | Browser scenes, render engines and explorable worlds | [Three.js](https://github.com/mrdoob/three.js), [Filament](https://github.com/google/filament), [MoonRay](https://github.com/dreamworksanimation/moonray), [Spark](https://github.com/sparkjsdev/spark), [Babylon.js](https://github.com/BabylonJS/Babylon.js) |
-| **Character motion** | Movement and performance for characters | [Kimodo](https://github.com/nv-tlabs/kimodo), [Mesh2Motion](https://github.com/Mesh2Motion/mesh2motion) |
-| **Animated 3D websites** | Three.js scenes, scroll films, exploded views and browser recording | [Open 3D Skills](https://github.com/Moh4696/open-3d-skills) |
+Start with the [shape of the beak](https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-hardsurface-modeling). Give the [wing a hinge](https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-character-rigging). Then [time the first wingbeat](https://github.com/EL4CTEO/blender-skills/tree/main/skills/blender-animation) so one last brass feather clicks into place just as the bird lifts off.
 
-## Choose the stack by the shot
+[Try the flight brief](SHOTS.md#the-last-feather) · [Watch *Colibri*](https://github.com/remi-kailli/blender-procedural-animation-skill/blob/main/media/colibri_film.mp4)
 
-| If the shot needs… | Begin with… | Add… |
-| --- | --- | --- |
-| An editable cinematic Blender scene | Blender Skills | Blender MCP for live inspection |
-| A large natural environment | Blender Skills | Infinigen or HunyuanWorld |
-| A new subject from an image or scan | Blender Skills | TripoSG, TRELLIS.2, VGGT or Depth Anything 3 |
-| A hero that has to perform | Blender Skills | Kimodo or Mesh2Motion |
-| An interactive browser experience | Three.js or Babylon.js | Open 3D Skills and a real-time renderer |
+## A wave in Tokyo
 
-## What this repository contains
+<img src="assets/crossing.webp" alt="White stripes on a wet Tokyo crossing curl into a paper wave behind a red origami crane." width="100%">
 
-- [`manifest.json`](manifest.json) — machine-readable layer map and source links.
-- [`DESIGN.md`](DESIGN.md) — visual direction, tokens and asset roles.
-- [`assets/hero-art.png`](assets/hero-art.png) — cinematic hero artwork.
-- [`assets/hero.svg`](assets/hero.svg) — editable type and layout fallback.
-- [`assets/arsenal-loop.gif`](assets/arsenal-loop.gif) — GitHub-safe animated hero loop.
-- [`assets/storyboard.svg`](assets/storyboard.svg) — four-beat creative treatment.
-- [`assets/pipeline.svg`](assets/pipeline.svg) — visual stack map.
-- [`NOTICE.md`](NOTICE.md) — source and rights notes.
+The white stripes are the foam. Follow a red paper crane as the road curls behind it.
 
-## Rights and provenance
+[Direct the wave](SHOTS.md#paper-tide) · [All three briefs](SHOTS.md)
 
-This repository links to independent projects and keeps their names, licenses and ownership intact. Each linked project has its own license, model terms, media rights and attribution requirements. Check the original source before redistribution or commercial use.
+---
 
-The cinematic community films shown in the accompanying UnpackAI Short remain separate works. They are references for the workflow and are not redistributed by this repository.
-
-## License
-
-The documentation and original visual assets written here are released under the [MIT License](LICENSE). Linked projects retain their own licenses.
+[Tools](TOOLS.md) · [Art & prompts](assets/README.md) · [Credits](NOTICE.md) · [License](LICENSE)

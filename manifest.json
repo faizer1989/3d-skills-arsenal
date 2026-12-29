@@ -1,26 +1,151 @@
 {
   "name": "3D Skills Arsenal",
-  "version": "0.3.0",
-  "purpose": "A production-minded visual map for agent-directed 3D shots",
+  "version": "0.4.0",
+  "purpose": "An editable Blender scene, three shot briefs and a curated library of tools for directing 3D animation with AI.",
   "public_repo": "https://github.com/faizer1989/3d-skills-arsenal",
   "core": "https://github.com/EL4CTEO/blender-skills",
   "art_direction": {
-    "mode": "README redesign",
-    "palette": {"background":"#061018","foreground":"#f6f0e6","primary":"#8fe5e0","accent":"#ffb45e","secondary":"#ff75c3"},
-    "motif": "a wireframe lens that becomes a world",
-    "assets": ["assets/hero-art.png","assets/hero.svg","assets/arsenal-loop.gif","assets/arsenal-loop.mp4","assets/storyboard.svg","assets/pipeline.svg"],
-    "design_spec": "DESIGN.md"
+    "mode": "Illustrated field guide",
+    "palette": {
+      "background": "#071216",
+      "foreground": "#FFF5DF",
+      "primary": "#FFB45D",
+      "accent": "#0B878D",
+      "secondary": "#FB5939"
+    },
+    "motif": "A fine line of light reveals the next change in a shot.",
+    "assets": [
+      "assets/arsenal-loop.gif",
+      "assets/arsenal-loop.mp4",
+      "assets/bloom.webp",
+      "assets/cover.webp",
+      "assets/crossing.webp",
+      "assets/fjord.jpg",
+      "assets/flight-study.webp",
+      "assets/hero-art.png",
+      "assets/hero.png",
+      "assets/hero.svg",
+      "assets/ice.webp",
+      "assets/library.svg",
+      "assets/library.webp",
+      "assets/pipeline.png",
+      "assets/pipeline.svg",
+      "assets/pipeline.webp",
+      "assets/storyboard.png",
+      "assets/storyboard.svg",
+      "assets/storyboard.webp"
+    ],
+    "design_spec": "DESIGN.md",
+    "source_notes": "assets/README.md"
   },
   "layers": [
-    {"id":"agent_control","name":"Agent control","repos":["https://github.com/ahujasid/mcp-for-blender"]},
-    {"id":"blender_spine","name":"Blender production spine","repos":["https://github.com/EL4CTEO/blender-skills"]},
-    {"id":"procedural_worlds","name":"Procedural worlds","repos":["https://github.com/princeton-vl/infinigen","https://github.com/vvoovv/blosm","https://github.com/takram-design-eng/three-geospatial"]},
-    {"id":"world_reconstruction","name":"World reconstruction","repos":["https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0"]},
-    {"id":"asset_reconstruction","name":"Asset reconstruction","repos":["https://github.com/VAST-AI-Research/TripoSG","https://github.com/microsoft/TRELLIS","https://github.com/facebookresearch/vggt","https://github.com/ByteDance-Seed/Depth-Anything-3"]},
-    {"id":"lookdev","name":"Materials and look development","repos":["https://github.com/carson-katri/dream-textures","https://polyhaven.com/","https://github.com/cnr-isti-vclab/meshlab"]},
-    {"id":"realtime","name":"Real-time and interactive 3D","repos":["https://github.com/mrdoob/three.js","https://github.com/google/filament","https://github.com/dreamworksanimation/moonray","https://github.com/sparkjsdev/spark","https://github.com/BabylonJS/Babylon.js"]},
-    {"id":"character_motion","name":"Character motion","repos":["https://github.com/nv-tlabs/kimodo","https://github.com/Mesh2Motion/mesh2motion"]},
-    {"id":"animated_web","name":"Animated 3D websites","repos":["https://github.com/Moh4696/open-3d-skills"]}
+    {
+      "id": "agent_control",
+      "name": "Agent control",
+      "repos": [
+        "https://github.com/ahujasid/mcp-for-blender"
+      ]
+    },
+    {
+      "id": "blender_spine",
+      "name": "Blender skills",
+      "repos": [
+        "https://github.com/EL4CTEO/blender-skills",
+        "https://github.com/remi-kailli/blender-procedural-animation-skill"
+      ]
+    },
+    {
+      "id": "procedural_worlds",
+      "name": "Procedural worlds",
+      "repos": [
+        "https://github.com/princeton-vl/infinigen",
+        "https://github.com/vvoovv/blosm",
+        "https://github.com/takram-design-engineering/three-geospatial"
+      ]
+    },
+    {
+      "id": "world_reconstruction",
+      "name": "World reconstruction",
+      "repos": [
+        "https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0"
+      ]
+    },
+    {
+      "id": "asset_reconstruction",
+      "name": "Asset reconstruction",
+      "repos": [
+        "https://github.com/VAST-AI-Research/TripoSG",
+        "https://github.com/microsoft/TRELLIS.2",
+        "https://github.com/facebookresearch/vggt",
+        "https://github.com/ByteDance-Seed/Depth-Anything-3"
+      ]
+    },
+    {
+      "id": "lookdev",
+      "name": "Materials and look development",
+      "repos": [
+        "https://github.com/carson-katri/dream-textures",
+        "https://polyhaven.com/",
+        "https://github.com/cnr-isti-vclab/meshlab"
+      ]
+    },
+    {
+      "id": "realtime",
+      "name": "Real-time and interactive 3D",
+      "repos": [
+        "https://github.com/mrdoob/three.js",
+        "https://github.com/google/filament",
+        "https://github.com/sparkjsdev/spark",
+        "https://github.com/BabylonJS/Babylon.js"
+      ]
+    },
+    {
+      "id": "character_motion",
+      "name": "Character motion",
+      "repos": [
+        "https://github.com/nv-tlabs/kimodo",
+        "https://github.com/Mesh2Motion/mesh2motion-app"
+      ]
+    },
+    {
+      "id": "animated_web",
+      "name": "Animated 3D websites",
+      "repos": [
+        "https://github.com/Moh4696/open-3d-skills"
+      ]
+    },
+    {
+      "id": "offline_rendering",
+      "name": "Offline rendering",
+      "repos": [
+        "https://github.com/OpenMoonRay/moonray"
+      ]
+    }
   ],
-  "rights": "Every linked project retains its own license and usage terms. Original visual assets in this repository are MIT licensed."
+  "rights": "Every linked project retains its own license and usage terms. Original visual assets in this repository are MIT licensed.",
+  "starter_scene": {
+    "title": "Moon Bloom",
+    "file": "scene/moon-bloom.blend",
+    "guide": "scene/README.md",
+    "renderer": "Cycles",
+    "tested_blender": [
+      "5.2.6",
+      "5.3.1"
+    ],
+    "size": [
+      1440,
+      600
+    ],
+    "fps": 24,
+    "first_frame": 1,
+    "last_frame": 96,
+    "preview_frame": 33,
+    "film": "assets/arsenal-loop.mp4",
+    "loop": "assets/arsenal-loop.gif"
+  },
+  "guides": {
+    "shots": "SHOTS.md",
+    "tools": "TOOLS.md",
+    "credits": "NOTICE.md"
+  }
 }
